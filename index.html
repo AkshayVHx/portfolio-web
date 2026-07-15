@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshay V H — Data Scientist & ML Engineer</title>
+  <meta name="description" content="Portfolio of Akshay V H — BCA graduate specializing in AI, Machine Learning, and Data Science. Explore projects in predictive modeling, deep learning, and data visualization." />
+  <meta name="keywords" content="Akshay V H, Data Scientist, Machine Learning, AI, Python, Portfolio, Kerala" />
+  <meta property="og:title" content="Akshay V H — Data Scientist & ML Engineer" />
+  <meta property="og:description" content="Innovative ML Engineer building intelligent systems from data." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-text">AV<span class="logo-dot">.</span></span>
+    </div>
+    <div class="nav-links">
+      <a href="#hero" class="nav-link" data-section="hero">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </div>
+    <button class="nav-cta" id="hireMeBtn">Hire Me</button>
+    <div class="nav-hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#hero" class="mobile-link">Home</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#experience" class="mobile-link">Experience</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- ═══════════════ HERO SECTION ═══════════════ -->
+  <section class="hero" id="hero">
+    <canvas id="neuralCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-title reveal-up">
+        <span class="title-line">I build</span>
+        <span class="title-line gradient-text" id="typedText"></span>
+        <span class="title-line">from data.</span>
+      </h1>
+      <p class="hero-subtitle reveal-up">
+        BCA (Hons.) graduate in AI, ML & Data Science — turning raw data into
+        intelligent decisions with Python, TensorFlow & beyond.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#projects" class="btn-primary">
+          <span>Explore My Work</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+      <div class="hero-stats reveal-up">
+        <div class="stat">
+          <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">ML Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="8">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">ML Algorithms</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="2">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Internships</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT SECTION ═══════════════ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">About Me</span>
+        <h2 class="section-title reveal-up">Passionate about <span class="gradient-text">intelligent systems</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual reveal-left">
+          <div class="profile-card">
+            <div class="profile-glow"></div>
+            <div class="profile-avatar">
+              <div class="avatar-initials">AV</div>
+              <div class="avatar-ring ring-1"></div>
+              <div class="avatar-ring ring-2"></div>
+              <div class="avatar-ring ring-3"></div>
+            </div>
+            <div class="profile-info">
+              <h3>Akshay V H</h3>
+              <p>Data Scientist & ML Engineer</p>
+              <div class="profile-location">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                Kochi, Kerala
+              </div>
+            </div>
+            <div class="profile-badges">
+              <span class="badge">🎓 BCA Hons.</span>
+              <span class="badge">🤖 AI/ML</span>
+              <span class="badge">📊 Data Science</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <p class="about-text">
+            I'm a <strong>BCA (Hons.) graduate</strong> specializing in Artificial Intelligence, Machine Learning, 
+            and Data Science from Kochi, Kerala. My passion lies in transforming complex datasets into 
+            <strong>actionable insights</strong> and building models that power real-world decisions.
+          </p>
+          <p class="about-text">
+            With hands-on experience in <strong>predictive modeling</strong>, deep learning pipelines, 
+            and data visualization, I've contributed to projects spanning credit risk, healthcare, 
+            sports analytics, and behavioral science — always aiming for that perfect balance of 
+            <strong>accuracy and interpretability</strong>.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">⚡</div>
+              <div>
+                <h4>Fast Learner</h4>
+                <p>Quickly adapts to new frameworks and domains</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🧠</div>
+              <div>
+                <h4>Problem Solver</h4>
+                <p>End-to-end ML pipeline architect</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🏆</div>
+              <div>
+                <h4>Hackathon Participant</h4>
+                <p>Led team at StackStorm 2026</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-contact-links">
+            <a href="mailto:akshayvhx@gmail.com" class="contact-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              akshayvhx@gmail.com
+            </a>
+            <a href="tel:+919072765871" class="contact-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              +91 9072765871
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ EXPERIENCE SECTION ═══════════════ -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Career</span>
+        <h2 class="section-title reveal-up">My <span class="gradient-text">Experience</span></h2>
+      </div>
+      <div class="timeline">
+        <!-- Experience 1 -->
+        <div class="timeline-item reveal-up" data-delay="0">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+            <div class="marker-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-badge">Current</div>
+              <span class="timeline-date">Aug 2025 – Feb 2026</span>
+            </div>
+            <h3 class="timeline-role">DS & ML Intern</h3>
+            <p class="timeline-company">Camerin Indian Institute of Upskill</p>
+            <ul class="timeline-points">
+              <li>Analyzed and preprocessed datasets using <strong>Python, SQL, Pandas, NumPy, Excel, and Power BI</strong> for predictive modeling and business reporting</li>
+              <li>Built and evaluated ML models using <strong>Scikit-learn and TensorFlow</strong> for classification and prediction</li>
+              <li>Performed end-to-end EDA, feature engineering, and model evaluation</li>
+              <li>Developed projects using <strong>VS Code, Google Colab, Git, and GitHub</strong> with version-controlled workflows</li>
+              <li>Participated in <strong>hackathons and technical workshops</strong></li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Python</span><span>TensorFlow</span><span>Scikit-learn</span><span>Power BI</span><span>SQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="timeline-item reveal-up" data-delay="200">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-badge completed">Completed</div>
+              <span class="timeline-date">July 2025 · 1 Month</span>
+            </div>
+            <h3 class="timeline-role">DS & ML Intern</h3>
+            <p class="timeline-company">Ethnotech Academy</p>
+            <ul class="timeline-points">
+              <li>Completed hands-on training in <strong>Python, SQL, Excel, Power BI, Machine Learning, and Data Analytics</strong></li>
+              <li>Built end-to-end projects covering EDA, preprocessing, visualization, and predictive modeling</li>
+              <li>Utilized <strong>Pandas, NumPy, Scikit-learn, TensorFlow, Git, GitHub, and Google Colab</strong></li>
+              <li>Cleared all technical assessments and project evaluations</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Pandas</span><span>NumPy</span><span>Power BI</span><span>Git</span><span>Google Colab</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS SECTION ═══════════════ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Portfolio</span>
+        <h2 class="section-title reveal-up">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-desc reveal-up">End-to-end ML systems built with precision and purpose</p>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 - Hero -->
+        <div class="project-card featured reveal-up" data-delay="0">
+          <div class="project-glow"></div>
+          <div class="project-number">01</div>
+          <div class="project-content">
+            <div class="project-icon">💳</div>
+            <div class="project-tags-top">
+              <span class="tag-featured">Featured</span>
+              <span class="tag-type">ML · BI · Deployment</span>
+            </div>
+            <h3 class="project-title">Credit Risk Prediction System</h3>
+            <p class="project-desc">
+              End-to-end ML pipeline for credit risk classification using ensemble methods. 
+              Features Power BI dashboards with DAX and live Streamlit deployment.
+            </p>
+            <div class="project-metrics">
+              <div class="metric"><span class="metric-icon">🎯</span> XGBoost · Random Forest · Logistic Reg.</div>
+              <div class="metric"><span class="metric-icon">📊</span> Power BI + DAX Dashboards</div>
+              <div class="metric"><span class="metric-icon">🚀</span> Deployed via Streamlit</div>
+            </div>
+            <div class="project-stack">
+              <span>XGBoost</span><span>Random Forest</span><span>Scikit-learn</span>
+              <span>Power BI</span><span>Streamlit</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal-up" data-delay="100">
+          <div class="project-glow"></div>
+          <div class="project-number">02</div>
+          <div class="project-content">
+            <div class="project-icon">🩺</div>
+            <div class="project-tags-top">
+              <span class="tag-type">ML · React · Hackathon</span>
+            </div>
+            <h3 class="project-title">Diabetes Prediction System</h3>
+            <p class="project-desc">
+              ML pipeline achieving <strong>77% accuracy</strong>. Led development at StackStorm 2026 
+              hackathon with React frontend integration.
+            </p>
+            <div class="project-accuracy">
+              <div class="accuracy-bar">
+                <div class="accuracy-fill" data-width="77"></div>
+              </div>
+              <span>77% Accuracy</span>
+            </div>
+            <div class="project-stack">
+              <span>Python</span><span>Scikit-learn</span><span>React</span><span>Pandas</span><span>NumPy</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal-up" data-delay="200">
+          <div class="project-glow"></div>
+          <div class="project-number">03</div>
+          <div class="project-content">
+            <div class="project-icon">🏏</div>
+            <div class="project-tags-top">
+              <span class="tag-type">ML · DL · Sports Analytics</span>
+            </div>
+            <h3 class="project-title">IPL Match & Score Prediction</h3>
+            <p class="project-desc">
+              MLP regression model on <strong>76K+ records</strong> achieving MAE of 19.7 runs 
+              with real-time inference interface.
+            </p>
+            <div class="project-metrics">
+              <div class="metric"><span class="metric-icon">📈</span> MAE: 19.7 runs · 76K+ records</div>
+              <div class="metric"><span class="metric-icon">🧪</span> Huber Loss · Adam Optimizer</div>
+            </div>
+            <div class="project-stack">
+              <span>TensorFlow</span><span>Keras</span><span>MLP</span><span>Scikit-learn</span><span>IPywidgets</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card reveal-up" data-delay="300">
+          <div class="project-glow"></div>
+          <div class="project-number">04</div>
+          <div class="project-content">
+            <div class="project-icon">😊</div>
+            <div class="project-tags-top">
+              <span class="tag-type">ML · Behavioral Analytics</span>
+            </div>
+            <h3 class="project-title">Social Media Happiness Prediction</h3>
+            <p class="project-desc">
+              Evaluated <strong>8 ML models</strong> with 4-fold cross-validation. Best R² ≈ 0.631 
+              (Linear Regression). Applications in Mental Health Analytics.
+            </p>
+            <div class="project-accuracy">
+              <div class="accuracy-bar">
+                <div class="accuracy-fill" data-width="63.1"></div>
+              </div>
+              <span>R² ≈ 0.631</span>
+            </div>
+            <div class="project-stack">
+              <span>Linear Regression</span><span>Random Forest</span><span>SVM</span><span>Gradient Boosting</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card reveal-up" data-delay="400">
+          <div class="project-glow"></div>
+          <div class="project-number">05</div>
+          <div class="project-content">
+            <div class="project-icon">😷</div>
+            <div class="project-tags-top">
+              <span class="tag-type">CNN · Deep Learning · Computer Vision</span>
+            </div>
+            <h3 class="project-title">Face Mask Detection</h3>
+            <p class="project-desc">
+              CNN-based deep learning model for <strong>real-time face mask detection</strong> 
+              from image data using TensorFlow.
+            </p>
+            <div class="project-metrics">
+              <div class="metric"><span class="metric-icon">🔍</span> Real-time Detection</div>
+              <div class="metric"><span class="metric-icon">🧠</span> CNN Architecture</div>
+            </div>
+            <div class="project-stack">
+              <span>TensorFlow</span><span>CNN</span><span>Deep Learning</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS SECTION ═══════════════ -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Expertise</span>
+        <h2 class="section-title reveal-up">Technical <span class="gradient-text">Arsenal</span></h2>
+        <p class="section-desc reveal-up">Technologies I wield to build intelligent systems</p>
+      </div>
+      <div class="skills-universe reveal-up">
+        <div class="skill-orbit orbit-1">
+          <div class="orbit-label">ML / AI</div>
+          <div class="orbit-ring"></div>
+          <div class="orbit-items">
+            <div class="orbit-item" style="--i:0; --n:6">
+              <div class="skill-pill">🌲 Random Forest</div>
+            </div>
+            <div class="orbit-item" style="--i:1; --n:6">
+              <div class="skill-pill">🚀 XGBoost</div>
+            </div>
+            <div class="orbit-item" style="--i:2; --n:6">
+              <div class="skill-pill">📈 Logistic Reg.</div>
+            </div>
+            <div class="orbit-item" style="--i:3; --n:6">
+              <div class="skill-pill">🔷 SVM</div>
+            </div>
+            <div class="orbit-item" style="--i:4; --n:6">
+              <div class="skill-pill">🌿 Decision Tree</div>
+            </div>
+            <div class="orbit-item" style="--i:5; --n:6">
+              <div class="skill-pill">📊 Gradient Boost</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category reveal-up" data-delay="0">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🐍</span>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Python</span><span class="skill-level">Expert</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>SQL</span><span class="skill-level">Advanced</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" data-delay="100">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🧠</span>
+            <h3>Deep Learning</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>TensorFlow / Keras</span><span class="skill-level">Advanced</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>CNN / MLP</span><span class="skill-level">Advanced</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" data-delay="200">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">📊</span>
+            <h3>Data & Visualization</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Pandas / NumPy</span><span class="skill-level">Expert</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Power BI / DAX</span><span class="skill-level">Advanced</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-label"><span>Matplotlib / Seaborn</span><span class="skill-level">Advanced</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" data-delay="300">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Tools & Platforms</h3>
+          </div>
+          <div class="skill-tags">
+            <span>Git & GitHub</span>
+            <span>VS Code</span>
+            <span>Google Colab</span>
+            <span>Jupyter Notebook</span>
+            <span>Streamlit</span>
+            <span>MS Excel</span>
+            <span>IPywidgets</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CERTIFICATIONS ═══════════════ -->
+  <section class="section certifications" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Credentials</span>
+        <h2 class="section-title reveal-up">Certifications &amp; <span class="gradient-text">Education</span></h2>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card reveal-up" data-delay="0">
+          <div class="cert-icon">🎓</div>
+          <div class="cert-content">
+            <h3>BCA (Hons.)</h3>
+            <p class="cert-sub">Specialization: AI, ML & Data Science</p>
+            <p class="cert-org">Bachelor of Computer Application</p>
+          </div>
+          <div class="cert-badge edu">Education</div>
+        </div>
+        <div class="cert-card reveal-up" data-delay="100">
+          <div class="cert-icon">🏅</div>
+          <div class="cert-content">
+            <h3>DS & ML Internship Certificate</h3>
+            <p class="cert-sub">Data Science & Machine Learning</p>
+            <p class="cert-org">Camerin Indian Institute of Upskill · Aug 2025 – Feb 2026</p>
+          </div>
+          <div class="cert-badge intern">Internship</div>
+        </div>
+        <div class="cert-card reveal-up" data-delay="200">
+          <div class="cert-icon">🤖</div>
+          <div class="cert-content">
+            <h3>ChatGPT for Everyone</h3>
+            <p class="cert-sub">Generative AI Fundamentals</p>
+            <p class="cert-org">HCL GUVI · July 2025</p>
+          </div>
+          <div class="cert-badge cert">Certificate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT SECTION ═══════════════ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-glow-bg"></div>
+      <div class="section-header">
+        <span class="section-tag reveal-up">Connect</span>
+        <h2 class="section-title reveal-up">Let's <span class="gradient-text">Work Together</span></h2>
+        <p class="section-desc reveal-up">Open to full-time roles, internships, and collaborations in Data Science & ML</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-item" id="emailContact">
+            <div class="contact-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:akshayvhx@gmail.com">akshayvhx@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item" id="phoneContact">
+            <div class="contact-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+919072765871">+91 9072765871</a>
+            </div>
+          </div>
+          <div class="contact-item" id="locationContact">
+            <div class="contact-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div>
+              <h4>Location</h4>
+              <p>Kochi, Kerala, India</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-btn" id="linkedinBtn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="social-btn" id="githubBtn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="contact-form reveal-right">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="nameInput">Your Name</label>
+              <input type="text" id="nameInput" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="emailInput">Email Address</label>
+              <input type="email" id="emailInput" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subjectInput">Subject</label>
+              <input type="text" id="subjectInput" placeholder="Job Opportunity / Collaboration" />
+            </div>
+            <div class="form-group">
+              <label for="messageInput">Message</label>
+              <textarea id="messageInput" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width" id="sendMessageBtn">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✅</div>
+            <h3>Message Sent!</h3>
+            <p>Thanks for reaching out. I'll get back to you soon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">AV<span class="logo-dot">.</span></div>
+        <p class="footer-tagline">Building intelligence, one model at a time.</p>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <p class="footer-copy">© 2026 Akshay V H · Designed with ❤️ & caffeine ☕</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
