@@ -53,24 +53,26 @@
     nav.classList.toggle('scrolled', window.scrollY > 60);
   }, { passive: true });
 
-  hamburger.addEventListener('click', () => {
-    mobileMenu.classList.toggle('open');
-    hamburger.classList.toggle('active');
-  });
+  if (hamburger && mobileMenu) {
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
 
-  // Close mobile menu on link click
-  document.querySelectorAll('.mobile-link').forEach(link => {
-    link.addEventListener('click', () => mobileMenu.classList.remove('open'));
-  });
-
-  // Hire Me → Contact
-  if (hireMeBtn) {
-    hireMeBtn.addEventListener('click', () => {
-      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        hamburger.classList.remove('active');
+      });
     });
   }
 
-  // Active nav link highlighting
+  if (hireMeBtn) {
+    hireMeBtn.addEventListener('click', () => {
+      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  }
+
   const sections = document.querySelectorAll('section[id]');
   const navLinks = document.querySelectorAll('.nav-link');
 
@@ -91,6 +93,8 @@
 (function initCursor() {
   const cursor = document.getElementById('cursor');
   const follower = document.getElementById('cursorFollower');
+  if (!cursor || !follower || window.matchMedia('(pointer: coarse)').matches) return;
+
   let mouseX = 0, mouseY = 0;
   let followerX = 0, followerY = 0;
 
@@ -110,7 +114,6 @@
   }
   animateFollower();
 
-  // Hover effect on interactive elements
   const hoverTargets = document.querySelectorAll('a, button, .project-card, .cert-card, .contact-item');
   hoverTargets.forEach(el => {
     el.addEventListener('mouseenter', () => {
@@ -165,7 +168,6 @@
   function draw() {
     ctx.clearRect(0, 0, W, H);
 
-    // Draw connections
     for (let i = 0; i < nodes.length; i++) {
       for (let j = i + 1; j < nodes.length; j++) {
         const dx = nodes[i].x - nodes[j].x;
@@ -185,7 +187,6 @@
         }
       }
 
-      // Mouse interaction: attract nearby nodes
       const dx = nodes[i].x - mouse.x;
       const dy = nodes[i].y - mouse.y;
       const mouseDist = Math.sqrt(dx * dx + dy * dy);
@@ -203,13 +204,11 @@
       }
     }
 
-    // Draw nodes
     nodes.forEach(node => {
       node.pulse += node.pulseSpeed;
       const pAlpha = 0.4 + Math.sin(node.pulse) * 0.3;
       const pRadius = node.r + Math.sin(node.pulse) * 0.8;
 
-      // Outer glow
       const grd = ctx.createRadialGradient(node.x, node.y, 0, node.x, node.y, pRadius * 4);
       grd.addColorStop(0, `rgba(0, 212, 255, ${pAlpha * 0.5})`);
       grd.addColorStop(1, 'transparent');
@@ -218,17 +217,14 @@
       ctx.arc(node.x, node.y, pRadius * 4, 0, Math.PI * 2);
       ctx.fill();
 
-      // Core dot
       ctx.fillStyle = `rgba(0, 212, 255, ${pAlpha})`;
       ctx.beginPath();
       ctx.arc(node.x, node.y, pRadius, 0, Math.PI * 2);
       ctx.fill();
 
-      // Update position
       node.x += node.vx;
       node.y += node.vy;
 
-      // Dampen & bounce
       node.vx *= 0.99;
       node.vy *= 0.99;
       if (node.x < 0 || node.x > W) { node.vx *= -1; node.x = Math.max(0, Math.min(W, node.x)); }
@@ -252,9 +248,9 @@
   const words = [
     'intelligence',
     'predictions',
-    'insights',
+    'AI assistants',
     'ML models',
-    'the future',
+    'web tools',
   ];
 
   let wordIndex = 0;
@@ -308,7 +304,7 @@
         const delay = entry.target.dataset.delay || 0;
         setTimeout(() => {
           entry.target.classList.add('visible');
-        }, parseInt(delay));
+        }, parseInt(delay, 10));
         observer.unobserve(entry.target);
       }
     });
@@ -327,7 +323,7 @@
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
-        const target = parseInt(entry.target.dataset.target);
+        const target = parseInt(entry.target.dataset.target, 10);
         animateNumber(entry.target, 0, target, 1500);
         observer.unobserve(entry.target);
       }
@@ -339,7 +335,7 @@
     function update(currentTime) {
       const elapsed = currentTime - startTime;
       const progress = Math.min(elapsed / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3); // ease-out-cubic
+      const eased = 1 - Math.pow(1 - progress, 3);
       el.textContent = Math.round(start + (end - start) * eased);
       if (progress < 1) requestAnimationFrame(update);
     }
@@ -407,7 +403,6 @@
     btn.textContent = 'Sending...';
     btn.disabled = true;
 
-    // Simulate async send
     setTimeout(() => {
       form.style.display = 'none';
       if (success) success.classList.add('visible');
@@ -415,10 +410,8 @@
   });
 })();
 
-// ── 12. SMOOTH SECTION TRANSITIONS (Apple-style) ────
+// ── 12. SMOOTH SECTION TRANSITIONS ──────────────────
 (function initSmoothSections() {
-  // Add perspective sections on scroll
-  const sections = document.querySelectorAll('.section');
   const hero = document.querySelector('.hero');
 
   window.addEventListener('scroll', () => {
@@ -457,15 +450,7 @@
   document.head.appendChild(style);
 })();
 
-// ── 15. LINK ANIMATIONS CSS INJECT ──────────────────
-(function injectAnimationsCSS() {
-  const link = document.createElement('link');
-  link.rel = 'stylesheet';
-  link.href = 'animations.css';
-  document.head.appendChild(link);
-})();
-
-// ── 16. ORBIT ANIMATION (JS-driven) ────────────────
+// ── 15. ORBIT ANIMATION (JS-driven) ────────────────
 (function initOrbit() {
   const orbitContainer = document.querySelector('.orbit-items');
   if (!orbitContainer) return;
@@ -490,7 +475,7 @@
   positionItems();
 })();
 
-// ── 17. FLOATING PARTICLES IN HERO ──────────────────
+// ── 16. FLOATING PARTICLES IN HERO ──────────────────
 (function initHeroParticles() {
   const hero = document.querySelector('.hero');
   if (!hero) return;
@@ -520,7 +505,6 @@
     setTimeout(() => p.remove(), (duration + 8) * 1000);
   }
 
-  // Create particles periodically
   for (let i = 0; i < 12; i++) setTimeout(createParticle, i * 600);
   setInterval(createParticle, 2000);
 })();
